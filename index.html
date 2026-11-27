@@ -17,6 +17,7 @@
   <link rel="preload" href="fonts/EBGaramond-normal-latin-3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/PublicSans-normal-latin-5.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion');setTimeout(function(){if(!d.classList.contains('motion-ready'))d.classList.remove('motion')},2500)}})(document.documentElement)</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -169,30 +170,100 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Így dolgozunk</h2>
-          <p>Az első egyeztetéstől a beépítésig egy kézben marad a munka, így mindenért mi felelünk.</p>
+    <section class="process" id="menet" aria-labelledby="menet-cim">
+      <div class="process__sticky">
+        <div class="wrap">
+          <div class="process__head">
+            <h2 id="menet-cim">A megrendelés menete</h2>
+            <p class="process__intro">Nyolc lépés az első beszélgetéstől a beépített bútorig. Mindegyiknél tudja, mi történik, és mi következik.</p>
+            <div class="process__meta" aria-hidden="true"><div class="process__bar"><span></span></div><div class="process__count"><b>01</b> / 08</div></div>
+          </div>
         </div>
-        <ol class="steps">
-          <li>
-            <h3>Felmérés</h3>
-            <p>Megnézzük a helyszínt, pontosan felmérjük a teret, és átbeszéljük, mire és hogyan fogja használni.</p>
-          </li>
-          <li>
-            <h3>Látványterv</h3>
-            <p>Belsőépítész kollégánk valósághű látványtervet készít, így előre látja a formákat, a színeket és az anyagok összhatását.</p>
-          </li>
-          <li>
-            <h3>Gyártás</h3>
-            <p>A jászjákóhalmi műhelyünkben készül, tapasztalt asztalosmesterek irányításával.</p>
-          </li>
-          <li>
-            <h3>Beépítés</h3>
-            <p>Saját szerelőink szállítják és építik be. Az ár a felmérést, a tervezést, a szállítást és a beépítést is tartalmazza.</p>
-          </li>
-        </ol>
+        <div class="process__track">
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/01-egyeztetes-m.jpg" srcset="img/folyamat/01-egyeztetes-s.jpg 333w, img/folyamat/01-egyeztetes-m.jpg 555w, img/folyamat/01-egyeztetes-l.jpg 1110w" sizes="(min-width: 861px) 42vw, 100vw" width="555" height="800" alt="Tervrajzok átbeszélése egy asztal fölött" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">01</span>
+              <h3>Egyeztetés</h3>
+              <p>Telefonon, e-mailben vagy személyesen elmondja, mit szeretne. Ha van alaprajz, fotó vagy egy kép, ami megtetszett, hozza magával. Már itt kiderül, milyen anyagokkal és nagyjából milyen árkategóriában gondolkodunk.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/02-felmeres-m.jpg" srcset="img/folyamat/02-felmeres-s.jpg 320w, img/folyamat/02-felmeres-m.jpg 533w, img/folyamat/02-felmeres-l.jpg 1067w" sizes="(min-width: 861px) 42vw, 100vw" width="533" height="800" alt="Mérőszalag egy kézben" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">02</span>
+              <h3>Felmérés</h3>
+              <p>Kimegyünk a helyszínre, és pontosan felmérjük a teret: a falakat, a nyílászárókat, a víz-, gáz- és villanyállásokat. Egyedi bútornál minden centiméter számít.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/03-tervezes-m.jpg" srcset="img/folyamat/03-tervezes-s.jpg 480w, img/folyamat/03-tervezes-m.jpg 800w, img/folyamat/03-tervezes-l.jpg 1600w" sizes="(min-width: 861px) 42vw, 100vw" width="800" height="450" alt="Tervrajz készítése ceruzával és vonalzóval" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">03</span>
+              <h3>Tervezés és látványterv</h3>
+              <p>Belsőépítész kollégánk megrajzolja a bútort, és valósághű látványtervet készít. Így még a gyártás előtt látja, hogyan fog kinézni a helyén, és bármin változtathatunk.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/04-anyag-m.jpg" srcset="img/folyamat/04-anyag-s.jpg 360w, img/folyamat/04-anyag-m.jpg 600w, img/folyamat/04-anyag-l.jpg 1200w" sizes="(min-width: 861px) 42vw, 100vw" width="600" height="800" alt="Különböző furnér- és fafaminták egy asztalon" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">04</span>
+              <h3>Anyagválasztás</h3>
+              <p>Fafaj, furnér, pác, festés, vasalatok, fogantyúk. Mintákon mutatjuk meg, mi hogyan néz ki a valóságban, és segítünk, hogy minden illeszkedjen a házhoz.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/05-gyartas-m.jpg" srcset="img/folyamat/05-gyartas-s.jpg 320w, img/folyamat/05-gyartas-m.jpg 533w, img/folyamat/05-gyartas-l.jpg 1067w" sizes="(min-width: 861px) 42vw, 100vw" width="533" height="800" alt="Asztalos gyalult fadarabon dolgozik" loading="lazy" decoding="async"></figure>
+              <figure class="pstep__inset"><img src="img/folyamat/05-gyartas-cnc-m.jpg" srcset="img/folyamat/05-gyartas-cnc-s.jpg 320w, img/folyamat/05-gyartas-cnc-m.jpg 533w, img/folyamat/05-gyartas-cnc-l.jpg 1067w" sizes="(min-width: 861px) 42vw, 100vw" width="533" height="800" alt="CNC marófej fát munkál meg" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">05</span>
+              <h3>Gyártás</h3>
+              <p>A bútor a jászjákóhalmi műhelyünkben készül. A pontos szabást és marást CNC megmunkálóközpont és Felder gépek végzik, a faragás, az intarzia és az illesztések kézi munka.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/06-feluletkezeles-m.jpg" srcset="img/folyamat/06-feluletkezeles-s.jpg 320w, img/folyamat/06-feluletkezeles-m.jpg 533w, img/folyamat/06-feluletkezeles-l.jpg 1067w" sizes="(min-width: 861px) 42vw, 100vw" width="533" height="800" alt="Lakk felhordása ecsettel fafelületre" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">06</span>
+              <h3>Felületkezelés</h3>
+              <p>Pácolás, lakkozás, festés vagy kézi antikolás. A felületet több rétegben és minden oldalról kezeljük, hogy szép maradjon és ne vetemedjen.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/folyamat/07-beepites-m.jpg" srcset="img/folyamat/07-beepites-s.jpg 480w, img/folyamat/07-beepites-m.jpg 800w, img/folyamat/07-beepites-l.jpg 1600w" sizes="(min-width: 861px) 42vw, 100vw" width="800" height="800" alt="Szekrény szerelése akkus fúróval" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">07</span>
+              <h3>Szállítás és beépítés</h3>
+              <p>Saját szerelőink szállítják és építik be a bútort, rögzítik a falhoz, és beállítják az ajtókat, fiókokat.</p>
+            </div>
+          </article>
+          <article class="pstep">
+            <div class="pstep__media">
+              <figure class="pstep__img"><img src="img/feldbau/fb18-m.jpg" srcset="img/feldbau/fb18-s.jpg 480w, img/feldbau/fb18-m.jpg 800w, img/feldbau/fb18-l.jpg 1600w" sizes="(min-width: 861px) 42vw, 100vw" width="800" height="600" alt="Elkészült dolgozószoba cseresznyefa falburkolattal és beépített szekrényekkel" loading="lazy" decoding="async"></figure>
+            </div>
+            <div class="pstep__text">
+              <span class="pstep__no">08</span>
+              <h3>Átadás</h3>
+              <p>Együtt átnézzük a kész munkát. Az ár a felmérést, a tervezést, a szállítást és a beépítést is tartalmazza.</p>
+              <a class="btn btn--light" href="kapcsolat.html">Ajánlatot kérek</a>
+            </div>
+          </article>
+        </div>
+        <p class="process__credit">Az 1–7. lépés képei illusztrációk (Unsplash), a 8. képen saját munkánk látható.</p>
       </div>
     </section>
 
@@ -233,6 +304,10 @@
       </div>
     </section>
 
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__line"><span>Lépcső</span><i>·</i><span>Beltéri ajtó</span><i>·</i><span>Konyhabútor</span><i>·</i><span>Nappali</span><i>·</i><span>Stílusbútor</span><i>·</i><span>Belsőépítészet</span><i>·</i><span>Lépcső</span><i>·</i><span>Beltéri ajtó</span><i>·</i><span>Konyhabútor</span><i>·</i><span>Nappali</span><i>·</i><span>Stílusbútor</span><i>·</i><span>Belsőépítészet</span><i>·</i><span>Lépcső</span><i>·</i><span>Beltéri ajtó</span><i>·</i><span>Konyhabútor</span><i>·</i><span>Nappali</span><i>·</i><span>Stílusbútor</span><i>·</i><span>Belsőépítészet</span></div>
+      <div class="marquee__line marquee__line--rev"><span>Lépcső</span><i>·</i><span>Beltéri ajtó</span><i>·</i><span>Konyhabútor</span><i>·</i><span>Nappali</span><i>·</i><span>Stílusbútor</span><i>·</i><span>Belsőépítészet</span><i>·</i><span>Lépcső</span><i>·</i><span>Beltéri ajtó</span><i>·</i><span>Konyhabútor</span><i>·</i><span>Nappali</span><i>·</i><span>Stílusbútor</span><i>·</i><span>Belsőépítészet</span><i>·</i><span>Lépcső</span><i>·</i><span>Beltéri ajtó</span><i>·</i><span>Konyhabútor</span><i>·</i><span>Nappali</span><i>·</i><span>Stílusbútor</span><i>·</i><span>Belsőépítészet</span></div>
+    </section>
     <section class="section section--alt">
       <div class="wrap">
         <div class="contact-band">
@@ -295,5 +370,6 @@
   </footer>
 
   <script src="js/main.js" defer></script>
+  <script src="js/motion.js" defer></script>
 </body>
 </html>
