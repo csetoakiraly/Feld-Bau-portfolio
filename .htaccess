@@ -1,0 +1,26 @@
+# A régi (PHP-s) oldal címeinek átirányítása az új oldalakra, hogy a Google-találatok és a régi linkek ne vesszenek el.
+Redirect 301 /index.php /
+Redirect 301 /bemutatkozas.php /rolunk.html
+Redirect 301 /belsoepiteszet.php /belsoepiteszet.html
+Redirect 301 /ajto.php /ajto.html
+Redirect 301 /konyha.php /konyha.html
+Redirect 301 /nappali-butor.php /nappali.html
+Redirect 301 /lepcso.php /lepcso.html
+Redirect 301 /fotogaleria.php /galeria.html
+Redirect 301 /geppark.php /rolunk.html
+Redirect 301 /ajto-ar.php /ajto.html
+Redirect 301 /konyha-ar.php /konyha.html
+Redirect 301 /nappali-butor-ar.php /nappali.html
+Redirect 301 /lepcso-ar.php /lepcso.html
+Redirect 301 /kapcsolat.php /kapcsolat.html
+Redirect 301 /sitemap.php /sitemap.xml
+
+AddDefaultCharset UTF-8
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kapcsolat és ajánlatkérés – Classic Design</title>
+  <meta name="description" content="Classic Design, 5100 Jászberény, Puskin sétány 14. Telefon: +36 30 383 7758, +36 20 368 7822. E-mail: info@classic-design.hu">
+  <link rel="canonical" href="https://www.classic-design.hu/kapcsolat.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:site_name" content="Classic Design">
+  <meta property="og:title" content="Kapcsolat és ajánlatkérés – Classic Design">
+  <meta property="og:description" content="Classic Design, 5100 Jászberény, Puskin sétány 14. Telefon: +36 30 383 7758, +36 20 368 7822. E-mail: info@classic-design.hu">
+  <meta property="og:url" content="https://www.classic-design.hu/kapcsolat.html">
+  <meta property="og:image" content="https://www.classic-design.hu/img/lepcso/43-l.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/EBGaramond-normal-latin-3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/PublicSans-normal-latin-5.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Classic Design</span>
+        <span class="brand__sub">Asztalosmunkák · Jászberény</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Főmenü">
+        <ul>
+          <li><a href="lepcso.html">Lépcső</a></li>
+          <li><a href="ajto.html">Beltéri ajtó</a></li>
+          <li><a href="konyha.html">Konyha</a></li>
+          <li><a href="nappali.html">Nappali</a></li>
+          <li><a href="stilusbutor.html">Stílusbútor</a></li>
+          <li><a href="belsoepiteszet.html">Belsőépítészet</a></li>
+          <li><a href="galeria.html">Galéria</a></li>
+          <li><a href="kapcsolat.html" aria-current="page">Kapcsolat</a></li>
+        </ul>
+      </nav>
+      <a class="header-phone" href="tel:+36303837758">+36 30 383 7758</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+    </div>
+  </header>
+
+  <main id="tartalom">
+<header class="page-head">
+      <div class="wrap">
+        <div class="page-head__grid">
+          <h1>Kapcsolat</h1>
+          <p class="lead">Hívjon, írjon, vagy töltse ki az űrlapot. Néhány mondat, és ha van, egy-két fotó vagy alaprajz elég ahhoz, hogy el tudjunk indulni.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section section--tight" style="padding-top:0">
+      <div class="wrap">
+        <div class="contact">
+          <div class="contact__info">
+            <h2>Elérhetőség</h2>
+            <dl class="specs">
+              <div><dt>Telefon</dt><dd><a href="tel:+36303837758">+36 30 383 7758</a><br><a href="tel:+36203687822">+36 20 368 7822</a></dd></div>
+              <div><dt>E-mail</dt><dd><a href="mailto:info@classic-design.hu">info@classic-design.hu</a></dd></div>
+              <div><dt>Iroda</dt><dd>5100 Jászberény,<br>Puskin sétány 14.</dd></div>
+              <div><dt>Műhely</dt><dd>Jászjákóhalma</dd></div>
+            </dl>
+            <p style="margin-top:20px"><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=J%C3%A1szber%C3%A9ny%2C+Puskin+s%C3%A9t%C3%A1ny+14" target="_blank" rel="noopener">Útvonal a térképen</a></p>
+          </div>
+
+          <div class="contact__form">
+            <h2>Üzenet</h2>
+            <div class="form-msg" id="form-ok">Köszönjük, az üzenetét megkaptuk. Hamarosan jelentkezünk.</div>
+            <div class="form-msg" id="form-err">Az üzenetet nem sikerült elküldeni. Kérjük, hívjon minket telefonon, vagy írjon az info@classic-design.hu címre.</div>
+            <form class="form" action="kuldes.php" method="post">
+              <div class="row">
+                <div>
+                  <label for="nev">Név</label>
+                  <input id="nev" name="nev" type="text" autocomplete="name" required>
+                </div>
+                <div>
+                  <label for="telefon">Telefon</label>
+                  <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+                </div>
+              </div>
+              <div>
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div>
+                <label for="tema">Miben segíthetünk?</label>
+                <select id="tema" name="tema">
+                  <option>Lépcső</option>
+                  <option>Ajtó</option>
+                  <option>Konyhabútor</option>
+                  <option>Nappali bútor</option>
+                  <option>Stílusbútor</option>
+                  <option>Belsőépítészet</option>
+                  <option>Egyéb</option>
+                </select>
+              </div>
+              <div>
+                <label for="uzenet">Üzenet</label>
+                <textarea id="uzenet" name="uzenet" required></textarea>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="weboldal">Ezt a mezőt hagyja üresen</label>
+                <input id="weboldal" name="weboldal" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <div>
+                <button class="btn" type="submit">Elküldöm</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Classic Design</div>
+          <p>Egyedi lépcsők, beltéri ajtók és bútorok.<br>Tervezés, gyártás és beépítés 1998 óta.</p>
+        </div>
+        <div>
+          <h4>Munkáink</h4>
+          <ul>
+            <li><a href="lepcso.html">Lépcső</a></li>
+            <li><a href="ajto.html">Beltéri ajtó</a></li>
+            <li><a href="konyha.html">Konyhabútor</a></li>
+            <li><a href="nappali.html">Nappali bútor</a></li>
+            <li><a href="stilusbutor.html">Stílusbútor</a></li>
+            <li><a href="belsoepiteszet.html">Belsőépítészet</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cég</h4>
+          <ul>
+            <li><a href="rolunk.html">Rólunk</a></li>
+            <li><a href="galeria.html">Galéria</a></li>
+            <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Elérhetőség</h4>
+          <ul>
+            <li>5100 Jászberény, Puskin sétány 14.</li>
+            <li><a href="tel:+36303837758">+36 30 383 7758</a></li>
+            <li><a href="tel:+36203687822">+36 20 368 7822</a></li>
+            <li><a href="mailto:info@classic-design.hu">info@classic-design.hu</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Classic Design, Jászberény</span>
+        <span>Műhely: Jászjákóhalma</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
